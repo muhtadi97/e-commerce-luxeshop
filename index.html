@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeShop | E-commerce Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/fluency/48/shopping-bag.png">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#">
+                    <img src="https://img.icons8.com/color/96/shopping-bag.png" alt="LuxeShop Logo" class="logo-image">
+                    <span>LuxeShop</span>
+                </a>
+            </div>
+            
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Beranda</a></li>
+                    <li><a href="#products" class="nav-link">Produk</a></li>
+                    <li><a href="#categories" class="nav-link">Kategori</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-icons">
+                <button class="icon-btn" id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="icon-btn" id="favorites-btn">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge" id="favorites-count">0</span>
+                </button>
+                <button class="icon-btn" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </button>
+                <button class="icon-btn" id="user-btn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Search Bar -->
+        <div class="search-container" id="search-container">
+            <div class="container">
+                <form id="search-form">
+                    <input type="text" id="search-input" placeholder="Cari produk...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                    <button type="button" id="close-search"><i class="fas fa-times"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Koleksi Premium Untuk Gaya Hidup Anda</h1>
+                    <p class="hero-subtitle">Temukan produk berkualitas tinggi dengan desain elegan dan harga terbaik.</p>
+                    <a href="#products" class="btn btn-primary">Jelajahi Produk</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                         alt="Online Shopping Experience" class="hero-banner">
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories" id="categories">
+            <div class="container">
+                <h2 class="section-title">Kategori Produk</h2>
+                <div class="categories-grid">
+                    <div class="category-card" data-category="elektronik">
+                        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Elektronik" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Elektronik</h3>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="fashion">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Fashion" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Fashion</h3>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="rumah">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Rumah Tangga" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Rumah Tangga</h3>
+                        </div>
+                    </div>
+                    <div class="category-card" data-category="olahraga">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Olahraga" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Olahraga</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products" id="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Produk Unggulan</h2>
+                    <div class="filter-options">
+                        <select id="category-filter">
+                            <option value="all">Semua Kategori</option>
+                            <option value="elektronik">Elektronik</option>
+                            <option value="fashion">Fashion</option>
+                            <option value="rumah">Rumah Tangga</option>
+                            <option value="olahraga">Olahraga</option>
+                        </select>
+                        <select id="sort-by">
+                            <option value="default">Urutkan</option>
+                            <option value="price-asc">Harga: Rendah ke Tinggi</option>
+                            <option value="price-desc">Harga: Tinggi ke Rendah</option>
+                            <option value="name">Nama: A-Z</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="products-grid" id="products-grid">
+                    <!-- Product cards will be generated by JavaScript -->
+                </div>
+                
+                <div class="load-more-container">
+                    <button id="load-more" class="btn btn-outline">Muat Lebih Banyak</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">Tentang LuxeShop</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>LuxeShop adalah destinasi belanja online terpercaya yang menawarkan produk-produk berkualitas tinggi dengan desain premium. Kami berkomitmen untuk memberikan pengalaman berbelanja yang mudah, aman, dan menyenangkan.</p>
+                        <p>Dengan berbagai kategori produk pilihan, Anda dapat menemukan segala kebutuhan dengan mudah. Setiap produk yang kami jual telah melalui proses kurasi ketat untuk memastikan kualitas terbaik.</p>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature">
+                            <img src="https://img.icons8.com/color/96/free-shipping.png" alt="Free Shipping">
+                            <h3>Gratis Pengiriman</h3>
+                            <p>Untuk pembelian di atas Rp 500.000</p>
+                        </div>
+                        <div class="feature">
+                            <img src="https://img.icons8.com/color/96/warranty-card.png" alt="Warranty">
+                            <h3>Garansi 100%</h3>
+                            <p>Uang kembali jika tidak puas</p>
+                        </div>
+                        <div class="feature">
+                            <img src="https://img.icons8.com/color/96/customer-support.png" alt="Customer Support">
+                            <h3>Dukungan 24/7</h3>
+                            <p>Tim customer service siap membantu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">Rp 0</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn">Checkout</button>
+            <button class="btn btn-outline" id="clear-cart">Kosongkan Keranjang</button>
+        </div>
+    </aside>
+
+    <!-- Favorites Sidebar -->
+    <aside class="favorites-sidebar" id="favorites-sidebar">
+        <div class="favorites-header">
+            <h3>Favorit Saya</h3>
+            <button class="close-favorites" id="close-favorites">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="favorites-items" id="favorites-items">
+            <!-- Favorites items will be added here -->
+        </div>
+        <div class="favorites-footer">
+            <p id="empty-favorites-message">Belum ada produk favorit</p>
+        </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Form Checkout</h3>
+                <button class="close-modal" id="close-checkout-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">No. Telepon</label>
+                        <input type="tel" id="phone" required>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Alamat Lengkap</label>
+                        <textarea id="address" rows="3" required></textarea>
+                        <span class="error-message" id="address-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="payment">Metode Pembayaran</label>
+                        <select id="payment" required>
+                            <option value="">Pilih metode</option>
+                            <option value="bank-transfer">Transfer Bank</option>
+                            <option value="credit-card">Kartu Kredit</option>
+                            <option value="e-wallet">E-Wallet</option>
+                            <option value="cod">COD (Bayar di Tempat)</option>
+                        </select>
+                        <span class="error-message" id="payment-error"></span>
+                    </div>
+                    
+                    <div class="payment-methods">
+                        <p>Metode Pembayaran yang Diterima:</p>
+                        <div class="payment-icons">
+                            <img src="https://img.icons8.com/color/48/visa.png" alt="Visa">
+                            <img src="https://img.icons8.com/color/48/mastercard.png" alt="Mastercard">
+                            <img src="https://img.icons8.com/color/48/paypal.png" alt="PayPal">
+                            <img src="https://img.icons8.com/color/48/google-wallet.png" alt="Google Pay">
+                        </div>
+                    </div>
+                    
+                    <div class="order-summary">
+                        <h4>Ringkasan Pesanan</h4>
+                        <div id="order-summary-items">
+                            <!-- Order summary will be added here -->
+                        </div>
+                        <div class="order-total">
+                            <span>Total:</span>
+                            <span id="order-total-price">Rp 0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Buat Pesanan</button>
+                        <button type="button" class="btn btn-outline" id="cancel-checkout">Batal</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal success-modal">
+            <div class="success-icon">
+                <img src="https://img.icons8.com/color/96/checked--v1.png" alt="Success">
+            </div>
+            <h3>Pesanan Berhasil!</h3>
+            <p>Terima kasih telah berbelanja di LuxeShop. Pesanan Anda sedang diproses dan akan dikirim secepatnya.</p>
+            <button class="btn btn-primary" id="close-success-modal">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <a href="#">
+                            <img src="https://img.icons8.com/color/96/shopping-bag.png" alt="LuxeShop Logo" class="logo-image">
+                            <span>LuxeShop</span>
+                        </a>
+                    </div>
+                    <p>Platform e-commerce terpercaya dengan produk berkualitas dan layanan terbaik.</p>
+                    <div class="social-links">
+                        <a href="#"><img src="https://img.icons8.com/color/48/facebook-new.png" alt="Facebook"></a>
+                        <a href="#"><img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram"></a>
+                        <a href="#"><img src="https://img.icons8.com/color/48/twitter.png" alt="Twitter"></a>
+                        <a href="#"><img src="https://img.icons8.com/color/48/youtube-play.png" alt="YouTube"></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#">Bantuan & FAQ</a></li>
+                        <li><a href="#">Cara Berbelanja</a></li>
+                        <li><a href="#">Pengiriman</a></li>
+                        <li><a href="#">Pengembalian</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                        <li><i class="fas fa-phone"></i> +62 812 3456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@luxeshop.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 LuxeShop. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
